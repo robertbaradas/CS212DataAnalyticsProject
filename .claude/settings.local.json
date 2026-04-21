@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(python -c ' *)",
+      "Bash(python -c \" import json with open\\('notebooks/02_form4_ingest.ipynb'\\) as f: nb = json.load\\(f\\) for cell in nb['cells']: if cell.get\\('id'\\) == '90306ad7': for out in cell.get\\('outputs', []\\): text = out.get\\('text', ''\\) if isinstance\\(text, list\\): print\\(''.join\\(text\\)\\) else: print\\(text\\) \")",
+      "Bash(python -c \" import json with open\\('notebooks/02_form4_ingest.ipynb'\\) as f: nb = json.load\\(f\\) for cell in nb['cells']: if cell.get\\('id'\\) == '90306ad7': for out in cell.get\\('outputs', []\\): text = out.get\\('text', ''\\) if isinstance\\(text, list\\): text = ''.join\\(text\\) print\\(text\\) \")",
+      "Bash(git checkout *)",
+      "Bash(git remote *)",
+      "Bash(git add *)",
+      "Bash(grep -E \"\\\\.env$|\\\\.parquet$|\\\\.venv\")"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+# Core
+polars>=1.12
+python-dotenv>=1.0
+
+# Data sources
+yfinance>=0.2.50
+fredapi>=0.5.2
+sec-api>=1.0.22
+
+# Modeling
+xgboost>=2.1
+scikit-learn>=1.5
+
+# Hyperparameter tuning and attribution
+optuna>=4.1
+shap>=0.46
+
+# Visualization
+matplotlib>=3.9
+
+# Notebook environment
+jupyterlab>=4.3
